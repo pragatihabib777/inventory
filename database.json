@@ -1,0 +1,9 @@
+{
+  "development": {
+    "user": "postgres",
+    "host": "localhost",
+    "database": "inventory_db",
+    "password": "7689060810",
+    "port": 5432
+  }
+}
